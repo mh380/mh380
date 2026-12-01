@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Marvin
 
-<!--
-**mh380/mh380** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer from Stuttgart, currently doing my M.Sc. in
+Computer Science and Media at HdM Stuttgart.
+I like building software people enjoy using: mobile apps with
+Flutter, the backend behind them and the UI on top.
 
-Here are some ideas to get you started:
+## Featured project
+**Generative Remote UI for Flutter** (my bachelor thesis)
+A server-driven UI system that delivers customer-specific screens
+to a Flutter app without an app store release.
+[Code](https://github.com/Bachelor-MMB7/flutter-remote-ui) ·
+[Slides](https://flutter-remote-ui-slides.netlify.app)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+Flutter · Dart · Kotlin · TypeScript · React · GraphQL ·
+Terraform · AWS
+
+## Beyond code
+Football, winter sports, building small apps for my everyday life
+and turning ideas into memorable moments.
